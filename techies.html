@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FUTURE TECHIES</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:20px;
+            background:rgba(0,0,0,0.6);
+        }
+
+        header h1{
+            font-size:40px;
+            letter-spacing:3px;
+        }
+
+        section{
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .container{
+            max-width:400px;
+            margin:auto;
+            background:rgba(255,255,255,0.1);
+            padding:30px;
+            border-radius:10px;
+            backdrop-filter: blur(10px);
+        }
+
+        input, select{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:none;
+            border-radius:5px;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            border:none;
+            border-radius:5px;
+            background:#00ffff;
+            color:black;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:white;
+        }
+
+        .courses{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .course-box{
+            width:250px;
+            padding:20px;
+            background:rgba(255,255,255,0.1);
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .course-box:hover{
+            transform:translateY(-5px);
+            background:rgba(0,255,255,0.2);
+        }
+
+        footer{
+            text-align:center;
+            padding:15px;
+            background:black;
+            margin-top:40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FUTURE TECHIES</h1>
+</header>
+
+<!-- LOGIN SECTION -->
+<section>
+    <h2>Login to Continue</h2>
+    <div class="container">
+        <form>
+            <input type="text" placeholder="Enter Username" required>
+            <input type="password" placeholder="Enter Password" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</section>
+
+<!-- COURSE SELECTION SECTION -->
+<section>
+    <h2>Select Your Course</h2>
+    <div class="container">
+        <form>
+            <select required>
+                <option value="">-- Choose Course Type --</option>
+                <option>Web Development</option>
+                <option>App Development</option>
+                <option>Artificial Intelligence</option>
+                <option>Cyber Security</option>
+                <option>Data Science</option>
+            </select>
+            <button type="submit">Enroll Now</button>
+        </form>
+    </div>
+</section>
+
+<!-- COURSE DISPLAY -->
+<section>
+    <h2>Available Courses</h2>
+    <div class="courses">
+
+        <div class="course-box">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS, JavaScript and build real websites.</p>
+        </div>
+
+        <div class="course-box">
+            <h3>App Development</h3>
+            <p>Create Android & iOS applications from scratch.</p>
+        </div>
+
+        <div class="course-box">
+            <h3>Artificial Intelligence</h3>
+            <p>Explore Machine Learning and AI technologies.</p>
+        </div>
+
+        <div class="course-box">
+            <h3>Cyber Security</h3>
+            <p>Understand ethical hacking and system protection.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 FUTURE TECHIES | All Rights Reserved
+</footer>
+
+</body>
+</html>
